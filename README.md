@@ -38,3 +38,9 @@
 ## 说明
 
 本模板为原创作品。免费版可自由使用与分享；完整版购买后自用，请勿转售或分享源文件。
+
+## Free Content Creator Planner
+
+Download the free edition: [Content-Creator-Planner-FREE.xlsx](Content-Creator-Planner-FREE.xlsx) — includes an Idea Bank and a Content Calendar.
+
+Full edition coming soon.
